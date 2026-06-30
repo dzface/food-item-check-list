@@ -1,0 +1,6 @@
+{
+  "name": "부자재 적합 체크리스트",
+  "description": "식품용 기구 및 부자재의 법적 규제 준수 여부, 한글 표시 사항, 수입 증명 등을 확인하고 구매 적합성을 판정하는 스마트 체크리스트 시스템입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
