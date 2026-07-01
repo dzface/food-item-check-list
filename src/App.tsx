@@ -1674,7 +1674,7 @@ export default function App() {
           ============================================================================ */}
       <footer className="no-print bg-white border-t border-slate-200 py-6 mt-12 text-center text-xs text-slate-400 font-medium">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2">
-          <div>© 2026 dzface@gmail.com </div>
+          <div>© 2026 dzface031@gmail.com </div>
         </div>
       </footer>
 
